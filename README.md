@@ -4,7 +4,7 @@ Proyecto de auditoría, limpieza, modelado de variables y análisis exploratorio
 
 ---
 
-## Estructura del Repositorio
+## Estructura del repositorio
 
 ```text
 ├── Proyecto_1_Datos_MartaOrtiz.xlsx               # Libro de trabajo completo (5 pestañas)
