@@ -1,4 +1,4 @@
-# Análisis Exploratorio del Catálogo Histórico de Netflix (Excel)
+# Análisis exploratorio del catálogo histórico de Netflix (Excel)
 
 Proyecto de auditoría, limpieza, modelado de variables y análisis exploratorio de datos (EDA) sobre el catálogo histórico de Netflix (`netflix_titles.csv`, fuente: Kaggle). El trabajo contrasta cuatro hipótesis de negocio mediante tablas dinámicas y un dashboard interactivo desarrollado íntegramente en Excel.
 
